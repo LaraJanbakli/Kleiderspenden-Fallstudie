@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="de">
+    
+    <!-- grundeinstellungen und Metadaten der Webseite -->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="stylesheet.css">
+        <link rel="stylesheet"
+         href="https://cdn.jsdelivr.net/npm/bootstrap@5.2/dist/css/bootstrap.min.css">
+         <title> Gemeinsam Gutes tun - Kleidung spenden  </title>
+         <meta name="description" 
+            content="Kleidung für Menschen in Not spenden,
+            Kriesenregionen unterstützen und
+            durch Kleiderrecycling Ressourcen schonen">
+    </head>
+
+    <!--Hauptinhalt der Webseite  -->
+    <body>
+
+        <!-- Aufbau des Headers mit Logo und Navigation -->
+        <header class=" text-center sticky-top bg-white">
+            <div class="mb-3">
+                <img src="logo.jpg" alt="logo"  width="100" >
+            </div>
+            <div>
+                <nav>
+                    <ul>
+                        <li><a href="#ueberuns">Über uns</a></li>
+                        <li><a href="#info">Aktuelle Krisengebiete </a></li>
+                        <li><a href="#formularid" onclick="document.querySelector(`.formular-section`).style.display=`block`;">Spenden</a></li>
+                        <li><a href="#kontakt">Kontakt </a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- main content -->
+    <main>
+        <!--aufbau von Hero-Section -->
+        <section class="hero">
+            <!--  -->
+            <div class="container">
+            <div class="row align-items-center g-0 flex-lg-row-reverse">
+               <div class="col-lg-5">
+                <img src="bild.jpg"  alt="primary-image" class="foto img-fluid" >
+               </div>
+               <div class="col-lg-7">
+                <h1 id="ueberschrift">Menschliche Gesten machen den Unterschied.<br>
+                    Treffen Sie die Entscheidung mit.</h1>
+                    <p> Wir unterstützen Menschen in Regionen, 
+                    die von Krieg und Armut geprägt sind. <br>
+                    Kleiderspenden helfen Bedürftigen, 
+                    schonen die Umwelt und nützen uns allen.
+                    </p>
+                    <button type="button" id="registrier-button" class="btn btn-outline-primary ">
+                     Spende registrieren
+                    </button>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!--Aufbau von über-uns-Section -->
+        <section id="ueberuns" style="scroll-margin-top: 200px; "> 
+            <h2 width="20"> Über uns:</h2>
+            <div>
+                <p>
+                    Wir sind eine Wohltätigkeitsorganisation mit über 30 Freiwilligen,
+                     die sich dafür einsetzen, Menschen in benachteiligten Regionen und denen,
+                     die aufgrund des Krieges ihre Häuser verlassen mussten, eine Chance zu geben.
+                <h5>Unsere bisherigen Erfolge: </h5>
+                <p> 
+                    In den vergangenen Jahren ist es uns gelungen,
+                     eine große Anzahl von Familien und Kindern zu erreichen und sie mit den Grundbedürfnissen wie Nahrung, 
+                     und Kleidung zu unterstützen.
+                </p>
+                <h5>Unser aktuelles Projekt
+                </h5>
+                <p>
+                    Familien, die unterhalb der Armutsgrenze leben, leiden unter dem Verlust ihrer grundlegendsten Menschenrechte. 
+                     Mit diesem Projekt konzentrieren wir uns darauf, gespendete Kleidung an sie zu verteilen,
+                     die für sie angesichts der strengen Winterkälte ein wahrer Schatz ist.
+                </p>
+                <h5>Umweltinitiative</h5>
+                <p>
+                     Zudem ist es eine wichtige Umweltinitiative, Kleidung zu recyceln, anstatt sie wegzuwerfen. 
+                      Wir danken Ihnen für Ihre Zusammenarbeit und Ihre Teilnahme an dieser Initiative.
+                </p>
+            </div>
+           </section>
+
+           <!--Aufbau von Krisgebiet-Section -->
+           <section id="info"  style="scroll-margin-top: 200px;">
+            <h2>
+                Wo wird Ihre Spende am dringendsten benötigt?
+            </h2>
+            <div>
+                <p>
+                   Unsere ausgewählten Projektregionen gehören zu den am stärksten von Krisen betroffenen Gebieten der Welt. 
+                   Hier ein Überblick über die aktuelle Lage:
+                <h5>Krieg, Vertreibung und humanitäre Not </h5>
+                <p> 
+                    - Jemen: Nach über einem Jahrzehnt des Konflikts ist die Lage verheerend.
+                     Über 5 Millionen Menschen sind innerhalb des Landes vertrieben,
+                     und mehr als 22 Millionen sind auf humanitäre Hilfe angewiesen.
+                </p>
+                <p>
+                    - Südsudan: Wiederkehrende bewaffnete Konflikte und Gewalt führen zu massenhafter Vertreibung. 
+                      Rund 9,9 Millionen Menschen (etwa 70 % der Bevölkerung) benötigen dringend Unterstützung.
+                </p>
+                <h5>Extreme Armut und Hunger</h5>
+                <p>
+                  - Madagaskar: Eines der ärmsten Länder der Welt. Rund 80 % der Bevölkerung leben von weniger als 2 Euro pro Tag. 
+                   Dürreperioden führen dazu, dass über eine Million Menschen unter Mangelernährung leiden.
+                </p>
+                <p>
+                    - Burundi: Chronische Armut, Klimakrisen und Binnenvertreibung prägen das Land.
+                      Etwa 1,77 Millionen Menschen sind von akuter Ernährungsunsicherheit betroffen.
+                </p>
+                <p>
+                    - Subsahara-Afrika: Diese Region umfasst mehrere Länder mit multiplen Krisen.
+                     Burundi, Südsudan und Madagaskar zählen zu den am stärksten von Hunger betroffenen Ländern weltweit.
+                </p>
+            </div>
+           </section>
+           
+            <!-- Formatierung von formular-section -->
+            <section class="formular-section" id="formularid">
+                <div class="erklaerung">
+                        <h3>Du entscheidest, wie du spendest.</h3>
+                        <p>
+                            Um dir die Kleiderspende so einfach wie möglich zu machen,
+                            kannst du selbst entscheiden, 
+                            welche Abgabemöglichkeit am besten zu dir passt:
+                            bequem von zu Hause abholen lassen,
+                            oder deine Spende beim nächstgelegenen Büro in deiner Nähe abgeben.
+                        </p>
+                </div>
+                <div id="wahl-button" >
+                    <button type="button" id="abgabe-button" class="btn btn-outline-primary">Abgabe im Büro </button>
+                    <button type="button" id="abholung-button" class="btn btn-outline-primary">Sammelfahrzeug rufen </button>
+                </div>
+            </section>
+            <section class="daten-section" hidden>
+                <form class="formular ">
+                    <h2 style="color:white; font-style:oblique; margin-bottom: 30px; ">
+                        Bitte ausfüllen
+                    </h2>
+                    <div>
+                        <label for="vorname">Vorname: </label>
+                        <input type="text" id="vorname" name="vorname">
+                    </div>
+                    <div>
+                        <label for="nachname">Nachname: </label>
+                        <input type="text" id="nachname" name="nachname">
+                    </div>
+                    <div class="hidden-field">
+                        <label for="email">E-mail: </label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                    <div class="hidden-field">
+                        <label for="telefonnr">Telefonnummer: </label>
+                        <input type="tel" id="telefonnr" name="telefonnr">
+                    </div>
+                    <div class="hidden-field">
+                        <label for="strasse">Straße und Hausnumme: </label>
+                        <input type="text" id="strasse" name="strasse">
+                    </div>
+                    <div class="hidden-field">
+                        <label for="plz">PLZ: </label>
+                        <input type="number" id="plz" name="plz">
+                    </div> 
+                    <div class="hidden-field">
+                        <label for="stadt">Ort: </label>
+                        <input type="text" id="stadt" name="stadt">
+                    </div> 
+                    <div class="kleidung ">
+                        <label >Art der Kleidung: </label>
+                        <div class="check-box">
+                            <label>
+                                <input type="checkbox" name="kleidung[]" value="damenkleidung">
+                                Damenkleidung
+                             </label>
+                            <label>
+                                <input type="checkbox" name="kleidung[]" value="herrenkleidung">
+                                Herrenkleidung
+                            </label>
+                            <label>
+                                <input type="checkbox" name="kleidung[]" value="kinderkleidung">
+                                Kinderkleidung
+                            </label>
+                            <label>
+                                <input type="checkbox" name="kleidung[]" value="winterkleidung">
+                                Winterkleidung
+                            </label>
+                            <label>
+                                <input type="checkbox" name="kleidung[]" value="sommerkleidung">
+                                Sommerkleidung
+                            </label>
+                        </div>
+                    </div>
+                        <div class="spende-ort"><label for="ort">An welchen Ort soll deine Sprende gehen? </label>
+                                <select id="ort" name="ort" required>
+                                    <option value="">bitte wählen</option>
+                                    <option value="subsahara-afrika">Subsahara-Africa</option>
+                                    <option value="jemen">Jemen</option>
+                                    <option value="suedsudan">Südssudan</option>
+                                    <option value="burundi">Burundi</option>
+                                    <option value="madagaskar">Madagaskar</option>
+                                </select>
+                            </div>
+                            <div id="fehler-text" style="color: rgb(243, 9, 9);"></div>
+                            <div class="row">
+                                <div class="col-6">
+                                <button type="submit" id="bestaetigung" class=" btn btn-outline-success ">
+                                    Bestätigung </button></div>
+                                <div class="col-6">
+                                <button type="reset" id="abbrechen" 
+                                style=" color: rgba(33, 74, 239, 0.778); " class="btn btn-outline-light">Abbrechen</button>
+                                    </div>
+                            </div>
+                        </div>
+                    </form>
+                </section>
+                <section class="bestaetigung-nachricht" 
+                id="bestaetigungnachricht" style="border: 10px solid rgb(238, 209, 173);"  hidden>
+                    <div>
+                        <h1 style="color:rgba(238, 209, 173, 0.875);"> Vielen Dank <span style="color: bisque;" id="return-name">
+                            </span> für deine Spende.</h1>
+                        <h4>Bestätigung der Registrierung:</h4>
+                        <p>Art der Kleidung: <span id="kleidung-art"></span></p>
+                        <p>Krisengebiet: <span id="Krisengebiet"></span> </p>
+                        <p>Die Registrierung wurde im <span id="datum"></span> Uhr</p>
+                        <p >Ort der Spende: <span id="wahl"></span></p>  
+                    </div>
+                </section>
+    </main>
+    <footer id="kontakt" class="bg-light text-center py-4 mt-5 border-top">
+        <div class="container">
+            <p class="mb-2 fw-bold">
+                Kleiderspende e.V.
+            </p>
+            <p class="mb-3 text-muted">
+                Musterstraße 24, 22113 Musterstadt | Tel.:0049123456
+            </p>
+            <p class="mb-3 small text-muted">
+                <strong>
+                    Datenschutz:
+                </strong>
+                Ihre eingegebene Daten werden ausschließlich Zur 
+                Organisation und Awicklung Ihrer Kleiderspende verwendet
+                und nicht an Dritte weitergegeben.
+            </p> 
+            <small class="text-muted">
+                &copy; 2026 Kleiderspende e.V. - Alle Rechte vorbehalten.
+            </small>
+        </div>   
+    </footer> 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2/dist/js/bootstrap.bundle.min.js"> </script>
+    <script src="main.js" defer></script>
+            </body> 
+            </html>

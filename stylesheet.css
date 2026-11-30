@@ -1,0 +1,161 @@
+/*Bezieht Padding und Border in die Gesamtbreite und gesamthöhe aller Elemente ein  */
+*{box-sizing: border-box;
+}
+
+/* Geeignete Formatierung für Navigation */
+header ul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    background-color:bisque;
+    padding: 15px;
+    font-weight:bold;
+    list-style: none;
+    font-style:italic ;
+    margin:0;
+}
+
+/* Formatierung von Link-Elementen */
+header ul li a{
+    color:rgb(4, 128, 177);
+    text-decoration: none;
+}
+
+/*Formatierung von Hero-section */
+.hero{
+    background-color:blanchedalmond;
+}
+
+/* Formatierung von Schaltfläche(Spende anmelden) */
+.hero button{
+    max-width: 250px;
+    height: 50px;
+    text-align: center;
+    font-size: large;   
+    width: 100%;  
+ }
+
+/*Formatierung von Überschrift h1 in Hero section und 
+Überschrift h2 in über-uns-Section und in Krisengebiete-Section und
+Überschrift h3 in erklärung-Section */
+h1 , h2 , h3{
+    color: rgba(16, 72, 145, 0.815);
+    font-style: italic;
+}
+
+/* Formatierung von Paragraph in der Seite */
+p{color: rgba(63, 30, 11, 0.829);
+    font-size: large;
+    font-style: oblique;
+}
+
+/* Formatierung von Über-uns-Section und Krisengebiete-Section */
+#ueberuns, #info{
+    max-width:800px ;
+    margin:100px auto;
+
+}
+
+/* Formatierung von Paragraph in Über-uns-Section und in Krisengebiete-Section */
+#ueberuns p, #info p{
+    font-style: normal;
+}
+
+/* Formatierung von h5 in über-uns-Section und in Krisengebiete-Section */
+#ueberuns h5, #info h5{
+    color:rgb(105, 27, 27) ;
+    font-style: oblique;
+}
+
+/* Formatierung von class erklärung in formular-section */
+.erklaerung{
+    max-width:550px;
+    margin:40px auto;
+}
+/* Formatierung von Buttons in formular-section und in daten-section */
+#wahl-button, #bestaetigung, #abbrechen{
+    text-align: center;
+    margin: 40px auto;  
+    max-width:500px ;
+    width:100%;
+    font-size: large;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:20px;
+}
+/* Formatierung der formular-section und der Bestätigungssektionen */
+.formular-section , .daten-section {
+    background-color: bisque;
+    margin:60px auto;
+    padding:60px;
+    max-width: 600px;
+    border-radius: 12px;
+    scroll-margin-top:200px;  
+}
+
+/* Formatierung von Eingabefeldern in daten-section   */
+.daten-section input{
+    width: 100%;
+    padding: 6px;
+    border:1px solid #ccc;
+    border-radius: 8px;
+}
+/* Formatierung von Labels in daten-section  */
+ .daten-section label{
+    
+    color: rgba(77, 30, 18, 0.807);
+    font-weight: 700;
+}
+
+/*Formatierung von Label in Checkbox */
+.check-box label{
+    color:rgb(17, 81, 101);
+    font-style: italic;
+    font-weight:30%;
+}
+
+/* Formatierun der Elemente Select und Option in der Klasse spende-ort  */
+.spende-ort select,.spende-ort option{
+    font-style: italic;
+    color: rgb(17, 81, 101);
+    font-weight:500;
+    border:1px solid #ccc;
+    border-radius: 8px;
+    width:50%;
+}
+
+/*Formatierung von Labels in Klasse spende-ort  */
+.spende-ort label{
+     margin-top: 4%;
+}
+
+/*Formatierung der Bestätigungssektion */
+.bestaetigung-nachricht{
+    margin: auto;
+    margin-top: 200px;
+    padding: 30px;
+    max-width: 600px;
+    border-radius: 12px;
+}
+
+/* Formatierung von bestaetigung-nachricht */
+.bestaetigung-nachricht p{
+     color:rgb(17, 81, 101);;
+     font-weight:700;
+}
+
+/* Formatierung von span in bestaetigung-nachricht */
+.bestaetigung-nachricht span{
+     color:rgb(126, 171, 231);
+}
+
+/* Formatierung von Überschrift h4 */
+h4{
+  font-weight:700;
+  color:rgb(17, 81, 101);;
+  font-style: italic;
+  padding-top:40px ;
+  padding-bottom:30px;
+}
